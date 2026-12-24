@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羽包包羊毛情报局</title>
+<meta name="description" content="港岛日常 · 香港本地生活 · 免费福利。羽包包的港岛捡漏日记，每日整理香港本地优惠与免费福利。">
+<style>
+  :root{
+    --bg:#fff8f1; --card:#ffffff; --ink:#3d2c29; --muted:#8a736c;
+    --accent:#e86a92; --accent-soft:#ffe3ec; --mint:#2e9e7b; --mint-soft:#dff5ec;
+    --amber:#b97a12; --amber-soft:#fff0d6; --line:#f3ddd2; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","PingFang HK","Microsoft YaHei","Noto Sans SC",sans-serif;
+    line-height:1.55;-webkit-text-size-adjust:100%}
+  header{padding:28px 18px 10px;text-align:center;max-width:880px;margin:0 auto}
+  .badge{display:inline-block;background:var(--accent-soft);color:var(--accent);
+    font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+  h1{margin:10px 0 4px;font-size:30px;letter-spacing:.02em}
+  .subtitle{margin:0;color:var(--muted);font-size:15px}
+  .meta{margin:12px 0 0;color:var(--muted);font-size:13px}
+  main{max-width:880px;margin:0 auto;padding:8px 14px 28px}
+  .search{width:100%;padding:12px 16px;font-size:16px;border:1.5px solid var(--line);
+    border-radius:999px;background:var(--card);color:var(--ink);outline:none}
+  .search:focus{border-color:var(--accent)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 6px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+    padding:7px 14px;border-radius:999px;font-size:14px;cursor:pointer}
+  .chip .n{color:var(--muted);font-size:12px;margin-left:4px}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .chip.active .n{color:#ffe3ec}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px;box-shadow:0 2px 10px rgba(232,106,146,.06);display:flex;flex-direction:column;gap:8px}
+  .card h2{margin:0;font-size:17px;line-height:1.4}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:12px;padding:2px 9px;border-radius:999px;background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+  .grade{font-weight:700;border:none}
+  .grade-S{background:var(--accent);color:#fff}
+  .grade-A{background:var(--mint-soft);color:var(--mint)}
+  .grade-B{background:var(--amber-soft);color:var(--amber)}
+  .grade-C{background:#f1e8e4;color:var(--muted)}
+  .unverified{background:var(--amber-soft);color:var(--amber);border:none;font-weight:600}
+  .deadline{color:var(--accent);font-weight:600;border:none;background:var(--accent-soft)}
+  .benefit{margin:0;font-size:15px}
+  .conditions{margin:0;font-size:13px;color:var(--muted)}
+  .labels{margin:0;font-size:12px;color:var(--muted)}
+  .actions{display:flex;gap:8px;margin-top:auto;padding-top:6px}
+  .btn{flex:1;text-align:center;text-decoration:none;font-size:14px;font-weight:600;
+    padding:10px 8px;border-radius:12px;cursor:pointer;border:1.5px solid var(--accent);
+    background:#fff;color:var(--accent)}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn:active{opacity:.75}
+  .empty,.loading{text-align:center;color:var(--muted);padding:36px 10px}
+  footer{max-width:880px;margin:0 auto;padding:6px 18px 36px;text-align:center;color:var(--muted);font-size:13px}
+  footer .brand{font-size:15px;color:var(--ink);font-weight:600;margin-bottom:6px}
+</style>
+</head>
+<body>
+<header>
+  <span class="badge">🎒 每天捡一点快乐</span>
+  <h1>羽包包羊毛情报局</h1>
+  <p class="subtitle">港岛日常 · 香港本地生活 · 免费福利</p>
+  <p class="meta" id="meta">正在加载最新优惠…</p>
+</header>
+<main>
+  <input class="search" id="search" type="search" placeholder="搜优惠、优惠码、商户…" aria-label="搜索优惠">
+  <nav class="chips" id="chips" aria-label="分类筛选"></nav>
+  <section class="grid" id="grid"><p class="loading">加载中…</p></section>
+</main>
+<footer>
+  <p class="brand">羽包包的港岛捡漏日记</p>
+  <p>优惠以官方页面 / 结算页为准；标「待实测」的条目请自行核实后再使用。<br>
+  本站只做信息整理，不构成购买建议；下单前请确认门槛、指定分店与有效期。</p>
+</footer>
+<script>
+(function(){
+  var CATEGORIES = ["全部","香港本地生活","AI会员","API/Token","服务器/云电脑","域名/托管","正版软件","平台会员限免","Steam/Epic游戏","隐藏优惠/兑换码"];
+  var deals = [], activeCat = "全部", query = "";
+  var grid = document.getElementById("grid");
+  var chipsEl = document.getElementById("chips");
+  var metaEl = document.getElementById("meta");
+
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function deadlineInfo(d){
+    if(!d.deadline) return d.permanent ? "长期" : "截止未注明";
+    var end;
+    if(/^\d{4}-\d{2}-\d{2}$/.test(d.deadline)){
+      end = new Date(d.deadline + "T23:59:59+08:00");
+    } else {
+      end = new Date(d.deadline);
+    }
+    if(isNaN(end)) return "截止 " + d.deadline;
+    var now = new Date();
+    var ms = end - now;
+    if(ms < 0) return "已过期";
+    var todayEnd = new Date(now); todayEnd.setHours(23,59,59,999);
+    if(end <= todayEnd) return "今天截止";
+    var days = Math.ceil((end - todayEnd) / 86400000);
+    if(days === 1) return "明天截止";
+    return days + "天后截止";
+  }
+  function labels(d){
+    var parts = [];
+    if(d.needs_card === "yes") parts.push("需绑卡");
+    if(d.needs_card === "no") parts.push("无需绑卡");
+    if(d.needs_real_name === "yes") parts.push("需实名");
+    if(d.auto_renew === "yes") parts.push("自动续费");
+    if(d.region_limit === "yes") parts.push("有地区限制");
+    if(d.new_user_only === "yes") parts.push("仅新客");
+    if(d.paid) parts.push("需消费");
+    if(d.original_price && d.original_price !== "未注明") parts.push("原价 " + d.original_price);
+    if(d.found_date) parts.push("收录 " + d.found_date);
+    return parts.join(" · ");
+  }
+  function renderChips(){
+    var counts = {"全部": deals.length};
+    deals.forEach(function(d){ counts[d.category] = (counts[d.category] || 0) + 1; });
+    chipsEl.innerHTML = CATEGORIES.map(function(cat){
+      var cls = cat === activeCat ? "chip active" : "chip";
+      return '<button class="' + cls + '" data-cat="' + esc(cat) + '">' + esc(cat) +
+        '<span class="n">' + (counts[cat] || 0) + "</span></button>";
+    }).join("");
+    Array.prototype.forEach.call(chipsEl.querySelectorAll(".chip"), function(btn){
+      btn.addEventListener("click", function(){
+        activeCat = btn.getAttribute("data-cat");
+        renderChips(); render();
+      });
+    });
+  }
+  function render(){
+    var q = query.trim().toLowerCase();
+    var list = deals.filter(function(d){
+      if(activeCat !== "全部" && d.category !== activeCat) return false;
+      if(!q) return true;
+      var hay = [d.name, d.category, d.benefit, d.conditions].join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    if(!list.length){
+      grid.innerHTML = '<p class="empty">这个分类暂时没有符合的优惠，换个关键词试试 🌿</p>';
+      return;
+    }
+    grid.innerHTML = list.map(function(d, i){
+      var tags = '<span class="tag grade grade-' + esc(d.grade) + '">' + esc(d.grade) + "级</span>" +
+        '<span class="tag">' + esc(d.category) + "</span>" +
+        '<span class="tag deadline">' + esc(deadlineInfo(d)) + "</span>" +
+        (d.unverified ? '<span class="tag unverified">待实测</span>' : "");
+      var linkBtn = d.url
+        ? '<a class="btn primary" href="' + esc(d.url) + '" target="_blank" rel="noopener noreferrer">官方链接</a>'
+        : "";
+      return '<article class="card">' +
+        "<h2>" + esc(d.name) + "</h2>" +
+        '<div class="tags">' + tags + "</div>" +
+        '<p class="benefit">' + esc(d.benefit) + "</p>" +
+        (d.conditions ? '<p class="conditions">' + esc(d.conditions) + "</p>" : "") +
+        '<p class="labels">' + esc(labels(d)) + "</p>" +
+        '<div class="actions">' + linkBtn +
+          '<button class="btn" data-copy="' + i + '">复制优惠信息</button>' +
+        "</div></article>";
+    }).join("");
+    Array.prototype.forEach.call(grid.querySelectorAll("[data-copy]"), function(btn){
+      btn.addEventListener("click", function(){
+        var d = list[Number(btn.getAttribute("data-copy"))];
+        var text = d.name + "\n" + d.benefit + (d.conditions ? "\n" + d.conditions : "");
+        function done(){ btn.textContent = "已复制 ✓"; setTimeout(function(){ btn.textContent = "复制优惠信息"; }, 1600); }
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+        } else { fallback(); }
+        function fallback(){
+          var ta = document.createElement("textarea");
+          ta.value = text; document.body.appendChild(ta);
+          ta.select(); try{ document.execCommand("copy"); }catch(e){}
+          document.body.removeChild(ta); done();
+        }
+      });
+    });
+  }
+  document.getElementById("search").addEventListener("input", function(e){
+    query = e.target.value; render();
+  });
+
+  fetch("deals.json?v=" + Date.now(), {cache: "no-store"})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      deals = data.deals || [];
+      var updated = data.updated_at ? data.updated_at.replace("T", " ").slice(0, 16) : "";
+      metaEl.textContent = "共 " + (data.count != null ? data.count : deals.length) +
+        " 条优惠 · 更新于 " + updated + " (HKT) · 每天 08:30 / 13:30 / 20:30 更新";
+      renderChips(); render();
+    })
+    .catch(function(){
+      metaEl.textContent = "";
+      grid.innerHTML = '<p class="empty">优惠加载失败，请稍后刷新 🌿</p>';
+    });
+})();
+</script>
+</body>
+</html>
