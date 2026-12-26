@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T20:27:49+08:00",
-  "count": 69,
+  "updated_at": "2026-12-26T08:39:41+08:00",
+  "count": 71,
   "deals": [
     {
       "name": "七牛云Conatus实名每日1亿Token免费（至12月31日）",
@@ -83,14 +83,14 @@
       "source": "羊毛三巡公开渠道整理"
     },
     {
-      "name": "Epic Sea of Stars: Sunset Edition 免费领取",
+      "name": "Epic DEATHLOOP 免费领取",
       "category": "Steam/Epic游戏",
       "grade": "A",
-      "benefit": "Epic节日神秘游戏第9款,回合制RPG完整版(含Throes of the Watchmaker扩展),免费入库永久保留,原价$34.99",
-      "conditions": "Epic账号领取,$0结账,无需下载;老用户可领,不绑卡",
-      "deadline": "2026-12-26T00:00:00+08:00",
+      "benefit": "Epic节日神秘游戏第10款，时间循环FPS完整版免费入库永久保留，原价$59.99，为本季至今最贵一款",
+      "conditions": "Epic账号领取，$0结账，无需下载；老用户可领，不绑卡",
+      "deadline": "2026-12-27T00:00:00+08:00",
       "url": "https://store.epicgames.com/free-games",
-      "original_price": "$34.99",
+      "original_price": "$59.99",
       "needs_card": "no",
       "needs_real_name": "unknown",
       "auto_renew": "no",
@@ -99,7 +99,7 @@
       "paid": false,
       "permanent": true,
       "unverified": false,
-      "found_date": "2026-12-25",
+      "found_date": "2026-12-26",
       "source": "羊毛三巡公开渠道整理"
     },
     {
@@ -523,6 +523,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "AEON聖誕大激賞照價再折（至12月28日）",
+      "category": "香港本地生活",
+      "grade": "B",
+      "benefit": "12月25-28日AEON/AEON STYLE/AEON SUPERMARKET：服飾旅遊/HOME COORDY/DAISO/Living Plaza照價再8折，超市美妝家品再9折，電器再95折，無最低消費；會員折實滿HK$800送$50電子券2張（高門檻）",
+      "conditions": "照價再折新老客均可（未注明會員要求），送券只限AEON會員單一發票折實滿800；部分貨品/專櫃/特許商除外，不可與會員券等同用",
+      "deadline": "2026-12-28T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "no",
+      "new_user_only": "no",
+      "paid": true,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-26",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "HopeGoo圣诞跨年每日抢券：18:00抢HK$50主题券至12月31日",
       "category": "香港本地生活",
       "grade": "B",
@@ -743,6 +763,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "GrexLabs 免Key免费模型API【待实测】",
+      "category": "API/Token",
+      "grade": "B",
+      "benefit": "官方称31个:free模型+auto:free免注册免Key免绑卡调用，含DeepSeek V4/Kimi K4/Nemotron 3 Ultra等，OpenAI兼容",
+      "conditions": "无需注册/Key/绑卡（官方口径）；第三方对额度口径冲突（官方称不限量/公平使用，第三方称无Key约100次/天），共享代理勿喂敏感内容",
+      "deadline": null,
+      "url": "https://www.grexlabs.in/free-anonymous-api",
+      "original_price": "未注明",
+      "needs_card": "no",
+      "needs_real_name": "no",
+      "auto_renew": "no",
+      "region_limit": "unknown",
+      "new_user_only": "no",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-26",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "HKTVmall舊客碼滿588減60（每月可用3次）",
       "category": "香港本地生活",
       "grade": "B",
@@ -843,6 +883,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "OrcaRouter 免费模型50次/天【待实测】",
+      "category": "API/Token",
+      "grade": "B",
+      "benefit": "轮换免费模型（现GLM 5.3 Flash/DeepSeek V4.1 Flash 1214等），10次/分钟、50次/天，UTC零点重置",
+      "conditions": "不绑卡；需绑定有历史的GitHub账号（或任意付费）才有免费资格；模型名单轮换",
+      "deadline": null,
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "no",
+      "needs_real_name": "unknown",
+      "auto_renew": "no",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-26",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "Tavily 搜索 API 免费额度",
       "category": "API/Token",
       "grade": "B",
@@ -923,34 +983,14 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
-      "name": "Servitro圣诞$100抽奖(12月25日开奖)",
-      "category": "隐藏优惠/兑换码",
-      "grade": "C",
-      "benefit": "$100奖池分10份$10,PayPal/加密货币发放",
-      "conditions": "LowEndTalk原帖评论参与,一人一次;12月25日开奖,报名是否仍开放未核实",
-      "deadline": "2026-12-25T23:59:00+08:00",
-      "url": null,
-      "original_price": "未注明",
-      "needs_card": "unknown",
-      "needs_real_name": "unknown",
-      "auto_renew": "unknown",
-      "region_limit": "unknown",
-      "new_user_only": "unknown",
-      "paid": false,
-      "permanent": false,
-      "unverified": true,
-      "found_date": "2026-12-25",
-      "source": "羊毛三巡公开渠道整理 · 待实测"
-    },
-    {
-      "name": "Steam World of Warships Starter Pack: Ishizuchi免费（至12月26日凌晨）",
+      "name": "Steam Avatar Legends Tagah角色包免费（至12月27/28日）",
       "category": "Steam/Epic游戏",
       "grade": "C",
-      "benefit": "DLC礼包免费入库永久保留，原价$24.20；本体免费游玩",
-      "conditions": "Steam账号领取；截止12月26日03:00 JST（约02:00 HKT，来源口径）",
-      "deadline": "2026-12-26T02:00:00+08:00",
+      "benefit": "Tagah角色DLC免费入库永久保留，原价$6.99",
+      "conditions": "需擁有付費本體Avatar Legends: The Fighting Game才能用；開發商稱至12月27日、Steam頁面至12月28日9:00 PT，口径冲突按27日領",
+      "deadline": "2026-12-27T23:59:00+08:00",
       "url": null,
-      "original_price": "$24.20",
+      "original_price": "$6.99",
       "needs_card": "no",
       "needs_real_name": "unknown",
       "auto_renew": "no",
@@ -959,7 +999,7 @@
       "paid": false,
       "permanent": true,
       "unverified": true,
-      "found_date": "2026-12-25",
+      "found_date": "2026-12-26",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
