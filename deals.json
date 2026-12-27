@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T08:29:53+08:00",
-  "count": 88,
+  "updated_at": "2026-12-27T13:27:45+08:00",
+  "count": 94,
   "deals": [
     {
       "name": "智谱ZCode圣诞GLM-5.4礼包1亿Token（第二轮12月27日0点）",
@@ -340,6 +340,26 @@
       "permanent": false,
       "unverified": true,
       "found_date": "2026-12-24",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
+      "name": "MegaSeek 每日1亿 DeepSeek Token 免费【待实测】",
+      "category": "API/Token",
+      "grade": "A",
+      "benefit": "DeepSeek V4.1 Flash 每天1亿token，免绑卡邮箱注册，每日重置（汇总源称本站已注册实测）",
+      "conditions": "邮箱注册；速度与限速未注明；第三方平台勿喂敏感内容，官方页未直核",
+      "deadline": null,
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "no",
+      "needs_real_name": "unknown",
+      "auto_renew": "no",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
@@ -703,6 +723,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "KKday香港码APP15HK新客满300减15/26PAY3NEW PayMe新客满500减50",
+      "category": "香港本地生活",
+      "grade": "B",
+      "benefit": "APP15HK：首次KKday App預訂滿HK$300減HK$15；26PAY3NEW：未用過KKday的PayMe新客戶單筆滿HK$500減HK$50（至12月31日）",
+      "conditions": "APP15HK限App首購；26PAY3NEW限PayMe付款新客戶，名額以結帳頁為準；兩碼能否疊加以結帳頁為準",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "yes",
+      "new_user_only": "yes",
+      "paid": true,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "OpenRouter Inworld语音接口限免至12月31日",
       "category": "API/Token",
       "grade": "B",
@@ -720,6 +760,26 @@
       "permanent": false,
       "unverified": true,
       "found_date": "2026-12-24",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
+      "name": "Uber香港码AFFHK1226：首两程各减HK$35（至12月31日）",
+      "category": "香港本地生活",
+      "grade": "B",
+      "benefit": "首两程各减HK$35",
+      "conditions": "新用户为主；叫車前加入Uber錢包，每程限用一碼；適用車種以App結帳頁為準",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "yes",
+      "new_user_only": "yes",
+      "paid": true,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
@@ -881,6 +941,26 @@
       "unverified": false,
       "found_date": "2026-12-24",
       "source": "羊毛三巡公开渠道整理"
+    },
+    {
+      "name": "PixAI 免费积分兑换码（多码合计约16万）",
+      "category": "隐藏优惠/兑换码",
+      "grade": "B",
+      "benefit": "PVHYZFTN、D8J89QF5、ZG28FMEC 各5万积分（至2027-03-31），D9PGZV5E3RHU 1万；另有多枚小额码",
+      "conditions": "PixAI网页版 个人资料→Membership & Credits→Redeem a code 逐个输入，每码每账号一次；部分码可能已领完",
+      "deadline": "2027-03-31T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
       "name": "Gemini Pro 随机折扣",
@@ -1183,6 +1263,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "KKday利東集團懷舊點心片皮鴨放題HK$99/位（預訂至12月27日）",
+      "category": "香港本地生活",
+      "grade": "C",
+      "benefit": "成人HK$99/位（原價HK$198），連加一茶芥實付約HK$126.8/位，午市11:30-15:00，2位起，送鮑魚灌湯餃",
+      "conditions": "KKday快閃預訂期至2026-12-27 23:59；最少提前2天預訂，部分日子不適用；電子憑證不設退款改期；分店以KKday頁為準",
+      "deadline": "2026-12-27T23:59:00+08:00",
+      "url": null,
+      "original_price": "HK$198/位",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "yes",
+      "new_user_only": "no",
+      "paid": true,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "Steam Avatar Legends Tagah角色包免费（至12月27/28日）",
       "category": "Steam/Epic游戏",
       "grade": "C",
@@ -1340,6 +1440,26 @@
       "permanent": false,
       "unverified": true,
       "found_date": "2026-12-26",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
+      "name": "HopeGoo码CITI2026：Citi卡高铁满50新客减30/酒店93折（至12月31日）",
+      "category": "香港本地生活",
+      "grade": "C",
+      "benefit": "高鐵滿HK$50新客減HK$30/現有客減HK$10，指定券滿30減10；港澳台/海外酒店93折各最多減100；機票滿210減30、新客滿299減80",
+      "conditions": "須Citi信用卡領券/付款（以券面為準）；推廣至2026-12-31或額滿即止",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "yes",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "yes",
+      "new_user_only": "no",
+      "paid": true,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-27",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
