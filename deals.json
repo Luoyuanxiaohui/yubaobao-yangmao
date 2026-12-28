@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T13:27:49+08:00",
-  "count": 112,
+  "updated_at": "2026-12-28T20:39:39+08:00",
+  "count": 117,
   "deals": [
     {
       "name": "七牛云Conatus实名每日1亿Token免费（至12月31日）",
@@ -1043,6 +1043,26 @@
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
+      "name": "Clixad 终端编程Agent每日30万credits免费（带广告）",
+      "category": "API/Token",
+      "grade": "B",
+      "benefit": "每日300000 credits免费额度，可用Claude Haiku 5.5/DeepSeek V4.1 Flash/Gemini 3.5 Flash-Lite等，Gemini 3.8 Flash免费至2027-01-15",
+      "conditions": "不绑卡、GitHub登录；代价是终端/网页内展示与输入内容匹配的广告，关广告或脚本调用扣credits，勿喂敏感代码",
+      "deadline": null,
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "no",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-28",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "Gemini Pro 随机折扣",
       "category": "AI会员",
       "grade": "B",
@@ -1363,6 +1383,26 @@
       "source": "羊毛三巡公开渠道整理"
     },
     {
+      "name": "Zipline CI/CD 免费档（每月12000 vCPU-分钟）",
+      "category": "域名/托管",
+      "grade": "B",
+      "benefit": "每月12000 vCPU-分钟免费（2 vCPU约6000分钟），另500 GiB Actions缓存免费；超出$0.001/vCPU-分钟",
+      "conditions": "GitHub登录；免费分钟不需绑卡（官方定价页口径）；仅Linux x86-64 runner",
+      "deadline": null,
+      "url": null,
+      "original_price": "超出$0.001/vCPU-分钟",
+      "needs_card": "no",
+      "needs_real_name": "unknown",
+      "auto_renew": "no",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": true,
+      "unverified": true,
+      "found_date": "2026-12-28",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
       "name": "智谱 GLM Coding Plan 7 天体验卡",
       "category": "AI会员",
       "grade": "B",
@@ -1441,6 +1481,26 @@
       "unverified": false,
       "found_date": "2026-12-28",
       "source": "羊毛三巡公开渠道整理"
+    },
+    {
+      "name": "蚂蚁数科 DTMaaS Token Plan 新客免费版（1000 Credit）",
+      "category": "API/Token",
+      "grade": "B",
+      "benefit": "新客¥0领1000 Credit（官方估算约2000次对话），一个Key调20+国产模型；第三方称邀请再得2000 Credit、本轮至2026-12-31",
+      "conditions": "新客限1次；须用Token Plan专属Agent Key；绑卡要求官方定价页未公布；邀请奖励/截止为第三方口径，以账号内规则为准",
+      "deadline": null,
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "unknown",
+      "new_user_only": "yes",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-28",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
       "name": "HKTVmall周一码95ENJOY9：精选电器满HK$99享95折",
@@ -1600,6 +1660,26 @@
       "permanent": false,
       "unverified": true,
       "found_date": "2026-12-27",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
+      "name": "Hostishere Discord抽奖：5台免费VPS 30天（至12月31日）",
+      "category": "服务器/云电脑",
+      "grade": "C",
+      "benefit": "5名获奖者各得30天VPS：1 CPU Ryzen 9 9950X、2GB DDR5、50GB NVMe、2TB流量，法兰克福",
+      "conditions": "仅在商家Discord参加；帖子未写需购买/绑卡，Discord内具体规则未核实",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "unknown",
+      "new_user_only": "unknown",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-28",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
@@ -2040,6 +2120,26 @@
       "permanent": false,
       "unverified": true,
       "found_date": "2026-12-26",
+      "source": "羊毛三巡公开渠道整理 · 待实测"
+    },
+    {
+      "name": "E2B Hobby新账号$100云沙箱额度",
+      "category": "服务器/云电脑",
+      "grade": "C",
+      "benefit": "新账号一次性$100云沙箱额度，10并发、单次最长1小时",
+      "conditions": "原则不绑卡，但部分账号会被要求$5卡验证（计入额度、不可退）；遇绑卡验证先停下确认",
+      "deadline": null,
+      "url": null,
+      "original_price": "未注明",
+      "needs_card": "unknown",
+      "needs_real_name": "unknown",
+      "auto_renew": "unknown",
+      "region_limit": "unknown",
+      "new_user_only": "yes",
+      "paid": false,
+      "permanent": false,
+      "unverified": true,
+      "found_date": "2026-12-28",
       "source": "羊毛三巡公开渠道整理 · 待实测"
     },
     {
